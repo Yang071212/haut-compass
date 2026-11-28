@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-27T22:02:21.610Z",
+  "updatedAt": "2026-11-28T22:05:20.241Z",
   "initialVerifiedAt": "2026-10-23T15:20:48.349800+00:00",
-  "lastAttemptAt": "2026-11-27T22:02:21.610Z",
+  "lastAttemptAt": "2026-11-28T22:05:20.241Z",
   "campus": [
     {
       "id": "campus-https://hqjt.haut.edu.cn/info/1072/12317.htm",
@@ -12,7 +12,7 @@
       "date": "2026-11-27",
       "category": "校园生活",
       "summary": "来自后勤服务中心的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lxy.haut.edu.cn/info/1016/18694.htm",
@@ -23,7 +23,7 @@
       "date": "2026-11-27",
       "category": "学院动态",
       "summary": "来自物理与新能源学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26873.htm",
@@ -34,7 +34,7 @@
       "date": "2026-11-27",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26863.htm",
@@ -45,7 +45,7 @@
       "date": "2026-11-27",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1029/14731.htm",
@@ -56,7 +56,7 @@
       "date": "2026-11-27",
       "category": "学生事务",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hjgc.haut.edu.cn/info/1026/18140.htm",
@@ -67,7 +67,7 @@
       "date": "2026-11-27",
       "category": "学生事务",
       "summary": "来自环境工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1097/23738.htm",
@@ -78,7 +78,7 @@
       "date": "2026-11-27",
       "category": "教务通知",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://pe.haut.edu.cn/info/1024/9193.htm",
@@ -89,7 +89,7 @@
       "date": "2026-11-27",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18725.htm",
@@ -100,7 +100,7 @@
       "date": "2026-11-26",
       "category": "学习资源",
       "summary": "来自图书馆的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17361.htm",
@@ -111,7 +111,7 @@
       "date": "2026-11-26",
       "category": "学生事务",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23943.htm",
@@ -122,7 +122,7 @@
       "date": "2026-11-26",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1008/14721.htm",
@@ -133,7 +133,7 @@
       "date": "2026-11-26",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26843.htm",
@@ -144,7 +144,7 @@
       "date": "2026-11-26",
       "category": "学生事务",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18715.htm",
@@ -155,7 +155,7 @@
       "date": "2026-11-25",
       "category": "学习资源",
       "summary": "来自图书馆的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hqjt.haut.edu.cn/info/1072/12307.htm",
@@ -166,7 +166,7 @@
       "date": "2026-11-25",
       "category": "校园生活",
       "summary": "来自后勤服务中心的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17311.htm",
@@ -177,7 +177,7 @@
       "date": "2026-11-25",
       "category": "教务通知",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23923.htm",
@@ -188,7 +188,7 @@
       "date": "2026-11-25",
       "category": "教务通知",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11824.htm",
@@ -199,7 +199,7 @@
       "date": "2026-11-25",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11814.htm",
@@ -210,7 +210,7 @@
       "date": "2026-11-25",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://gradstu.haut.edu.cn/info/1117/10819.htm",
@@ -221,7 +221,7 @@
       "date": "2026-11-25",
       "category": "教务通知",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hxhgyhjxy.haut.edu.cn/info/1174/31047.htm",
@@ -232,7 +232,7 @@
       "date": "2026-11-25",
       "category": "学院动态",
       "summary": "来自化学化工学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hjgc.haut.edu.cn/info/1026/18130.htm",
@@ -243,7 +243,7 @@
       "date": "2026-11-25",
       "category": "学院动态",
       "summary": "来自环境工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1089/23618.htm",
@@ -254,7 +254,7 @@
       "date": "2026-11-25",
       "category": "教务通知",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23913.htm",
@@ -265,7 +265,7 @@
       "date": "2026-11-25",
       "category": "教务通知",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1029/14711.htm",
@@ -276,7 +276,7 @@
       "date": "2026-11-25",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1097/23658.htm",
@@ -287,7 +287,7 @@
       "date": "2026-11-25",
       "category": "学院动态",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jwc.haut.edu.cn/info/1114/15951.htm",
@@ -309,7 +309,7 @@
       "date": "2026-11-24",
       "category": "校园通知",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62518.htm",
@@ -320,7 +320,7 @@
       "date": "2026-11-24",
       "category": "校园通知",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23903.htm",
@@ -331,7 +331,7 @@
       "date": "2026-11-24",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11774.htm",
@@ -342,7 +342,7 @@
       "date": "2026-11-24",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11764.htm",
@@ -353,7 +353,7 @@
       "date": "2026-11-24",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11784.htm",
@@ -364,7 +364,7 @@
       "date": "2026-11-24",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16696.htm",
@@ -375,7 +375,7 @@
       "date": "2026-11-23",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62508.htm",
@@ -386,7 +386,7 @@
       "date": "2026-11-23",
       "category": "校园通知",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26833.htm",
@@ -397,7 +397,7 @@
       "date": "2026-11-23",
       "category": "就业实习",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1031/14691.htm",
@@ -408,7 +408,7 @@
       "date": "2026-11-23",
       "category": "学生事务",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1092/23893.htm",
@@ -419,7 +419,7 @@
       "date": "2026-11-23",
       "category": "教务通知",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1031/14681.htm",
@@ -430,7 +430,7 @@
       "date": "2026-11-23",
       "category": "学生事务",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11744.htm",
@@ -474,7 +474,7 @@
       "date": "2026-11-23",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/2061/17301.htm",
@@ -485,7 +485,7 @@
       "date": "2026-11-22",
       "category": "学院动态",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23883.htm",
@@ -496,7 +496,7 @@
       "date": "2026-11-22",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1097/23568.htm",
@@ -507,7 +507,7 @@
       "date": "2026-11-21",
       "category": "学院动态",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23933.htm",
@@ -518,7 +518,7 @@
       "date": "2026-11-21",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://design.haut.edu.cn/info/1030/19967.htm",
@@ -529,7 +529,7 @@
       "date": "2026-11-20",
       "category": "学生事务",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hjgc.haut.edu.cn/info/1026/18120.htm",
@@ -540,7 +540,7 @@
       "date": "2026-11-20",
       "category": "教务通知",
       "summary": "来自环境工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17291.htm",
@@ -551,7 +551,7 @@
       "date": "2026-11-20",
       "category": "学院动态",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23743.htm",
@@ -562,7 +562,7 @@
       "date": "2026-11-20",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11694.htm",
@@ -584,7 +584,7 @@
       "date": "2026-11-20",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1008/14661.htm",
@@ -595,7 +595,7 @@
       "date": "2026-11-20",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23793.htm",
@@ -606,7 +606,7 @@
       "date": "2026-11-20",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11704.htm",
@@ -628,7 +628,7 @@
       "date": "2026-11-19",
       "category": "学生事务",
       "summary": "来自党委学生工作部的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://xgb.haut.edu.cn/info/1055/31738.htm",
@@ -639,7 +639,7 @@
       "date": "2026-11-19",
       "category": "学生事务",
       "summary": "来自党委学生工作部的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://gradstu.haut.edu.cn/info/1116/10789.htm",
@@ -650,7 +650,7 @@
       "date": "2026-11-19",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19651.htm",
@@ -683,7 +683,7 @@
       "date": "2026-11-19",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11684.htm",
@@ -705,7 +705,7 @@
       "date": "2026-11-19",
       "category": "学院动态",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lysp.haut.edu.cn/info/1956/44098.htm",
@@ -716,7 +716,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自粮油食品学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lswz.haut.edu.cn/info/1067/10988.htm",
@@ -727,7 +727,7 @@
       "date": "2026-11-18",
       "category": "教务通知",
       "summary": "来自粮食和物资储备学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16686.htm",
@@ -738,7 +738,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://pe.haut.edu.cn/info/1014/9143.htm",
@@ -749,7 +749,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18695.htm",
@@ -760,7 +760,7 @@
       "date": "2026-11-18",
       "category": "学习资源",
       "summary": "来自图书馆的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19641.htm",
@@ -782,7 +782,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自环境工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17231.htm",
@@ -837,7 +837,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11644.htm",
@@ -892,7 +892,7 @@
       "date": "2026-11-18",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://computer.haut.edu.cn/info/1027/34742.htm",
@@ -903,7 +903,7 @@
       "date": "2026-11-17",
       "category": "教务通知",
       "summary": "来自信息科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://design.haut.edu.cn/info/1030/19897.htm",
@@ -914,7 +914,7 @@
       "date": "2026-11-17",
       "category": "竞赛活动",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1117/11624.htm",
@@ -925,7 +925,7 @@
       "date": "2026-11-17",
       "category": "校园通知",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://gradstu.haut.edu.cn/info/1116/10779.htm",
@@ -936,7 +936,7 @@
       "date": "2026-11-17",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hjgc.haut.edu.cn/info/1026/18080.htm",
@@ -958,7 +958,7 @@
       "date": "2026-11-17",
       "category": "学生事务",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17201.htm",
@@ -980,7 +980,7 @@
       "date": "2026-11-17",
       "category": "教务通知",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19721.htm",
@@ -991,7 +991,7 @@
       "date": "2026-11-17",
       "category": "学院动态",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19701.htm",
@@ -1002,7 +1002,7 @@
       "date": "2026-11-17",
       "category": "学院动态",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19751.htm",
@@ -1013,7 +1013,7 @@
       "date": "2026-11-17",
       "category": "学院动态",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19771.htm",
@@ -1024,7 +1024,7 @@
       "date": "2026-11-17",
       "category": "学院动态",
       "summary": "来自法学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18675.htm",
@@ -1035,7 +1035,7 @@
       "date": "2026-11-16",
       "category": "学习资源",
       "summary": "来自图书馆的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1117/11604.htm",
@@ -1046,7 +1046,7 @@
       "date": "2026-11-16",
       "category": "校园通知",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1097/23478.htm",
@@ -1079,7 +1079,7 @@
       "date": "2026-11-16",
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23733.htm",
@@ -1101,7 +1101,7 @@
       "date": "2026-11-16",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17211.htm",
@@ -1123,7 +1123,7 @@
       "date": "2026-11-16",
       "category": "学院动态",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11614.htm",
@@ -1156,7 +1156,7 @@
       "date": "2026-11-15",
       "category": "校园通知",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://economics.haut.edu.cn/info/1099/32616.htm",
@@ -1178,7 +1178,7 @@
       "date": "2026-11-13",
       "category": "教务通知",
       "summary": "来自教务处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lxy.haut.edu.cn/info/1016/18664.htm",
@@ -1189,7 +1189,7 @@
       "date": "2026-11-13",
       "category": "学院动态",
       "summary": "来自物理与新能源学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cs.haut.edu.cn/info/1411/9854.htm",
@@ -1200,7 +1200,7 @@
       "date": "2026-11-13",
       "category": "科研学术",
       "summary": "来自复杂性科学研究院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lysp.haut.edu.cn/info/1956/44038.htm",
@@ -1211,7 +1211,7 @@
       "date": "2026-11-13",
       "category": "学院动态",
       "summary": "来自粮油食品学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hqjt.haut.edu.cn/info/1072/12277.htm",
@@ -1222,7 +1222,7 @@
       "date": "2026-11-13",
       "category": "校园生活",
       "summary": "来自后勤服务中心的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23663.htm",
@@ -1244,7 +1244,7 @@
       "date": "2026-11-13",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18655.htm",
@@ -1255,7 +1255,7 @@
       "date": "2026-11-13",
       "category": "竞赛活动",
       "summary": "来自图书馆的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11584.htm",
@@ -1420,7 +1420,7 @@
       "date": "2026-11-12",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26773.htm",
@@ -1431,7 +1431,7 @@
       "date": "2026-11-12",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1097/23368.htm",
@@ -1464,7 +1464,7 @@
       "date": "2026-11-12",
       "category": "学院动态",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://design.haut.edu.cn/info/1030/19867.htm",
@@ -1475,7 +1475,7 @@
       "date": "2026-11-12",
       "category": "学院动态",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62438.htm",
@@ -1486,7 +1486,7 @@
       "date": "2026-11-12",
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18635.htm",
@@ -1574,7 +1574,7 @@
       "date": "2026-11-12",
       "category": "学院动态",
       "summary": "来自设计艺术学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jwc.haut.edu.cn/info/1114/15881.htm",
@@ -1585,7 +1585,7 @@
       "date": "2026-11-11",
       "category": "教学教务",
       "summary": "来自教务处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19511.htm",
@@ -1607,7 +1607,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16616.htm",
@@ -1618,7 +1618,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17151.htm",
@@ -1684,7 +1684,7 @@
       "date": "2026-11-11",
       "category": "学生事务",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://design.haut.edu.cn/info/1030/19817.htm",
@@ -1706,7 +1706,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/2061/17111.htm",
@@ -1717,7 +1717,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/2061/17101.htm",
@@ -1739,7 +1739,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17161.htm",
@@ -1761,7 +1761,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1013/16776.htm",
@@ -1772,7 +1772,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1013/16786.htm",
@@ -1783,7 +1783,7 @@
       "date": "2026-11-11",
       "category": "学院动态",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19491.htm",
@@ -1805,7 +1805,7 @@
       "date": "2026-11-10",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lysp.haut.edu.cn/info/2066/44018.htm",
@@ -1816,7 +1816,7 @@
       "date": "2026-11-10",
       "category": "竞赛活动",
       "summary": "来自粮油食品学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://gradstu.haut.edu.cn/info/1117/10749.htm",
@@ -1827,7 +1827,7 @@
       "date": "2026-11-10",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62418.htm",
@@ -1838,7 +1838,7 @@
       "date": "2026-11-10",
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23623.htm",
@@ -1882,7 +1882,7 @@
       "date": "2026-11-10",
       "category": "学生事务",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16596.htm",
@@ -1904,7 +1904,7 @@
       "date": "2026-11-10",
       "category": "学院动态",
       "summary": "来自电气工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16676.htm",
@@ -1915,7 +1915,7 @@
       "date": "2026-11-10",
       "category": "竞赛活动",
       "summary": "来自材料科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23563.htm",
@@ -2003,7 +2003,7 @@
       "date": "2026-11-09",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cee.haut.edu.cn/info/1032/14571.htm",
@@ -2058,7 +2058,7 @@
       "date": "2026-11-06",
       "category": "学生事务",
       "summary": "2027年寒假交流项目面向我校全日制中国籍在校生：联合国实习和校际交流项目11月30日截止，全球治理青年领导力项目12月31日截止。学校提供往返机票或分档资助，完成项目后还可申请1000—5000元项目奖学金；具体语言要求见项目详情。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hqjt.haut.edu.cn/info/1072/12227.htm",
@@ -2069,7 +2069,7 @@
       "date": "2026-11-06",
       "category": "校园生活",
       "summary": "来自后勤服务中心的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19431.htm",
@@ -2091,7 +2091,7 @@
       "date": "2026-11-06",
       "category": "就业实习",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11484.htm",
@@ -2135,7 +2135,7 @@
       "date": "2026-11-06",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16576.htm",
@@ -2179,7 +2179,7 @@
       "date": "2026-11-06",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mse.haut.edu.cn/info/1062/16566.htm",
@@ -2234,7 +2234,7 @@
       "date": "2026-11-05",
       "category": "学院动态",
       "summary": "来自化学化工学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://aidata.haut.edu.cn/info/1009/14148.htm",
@@ -2256,7 +2256,7 @@
       "date": "2026-11-05",
       "category": "教务通知",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19421.htm",
@@ -2300,7 +2300,7 @@
       "date": "2026-11-05",
       "category": "学院动态",
       "summary": "来自生物工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1088/23543.htm",
@@ -2432,7 +2432,7 @@
       "date": "2026-11-04",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19411.htm",
@@ -2542,7 +2542,7 @@
       "date": "2026-11-04",
       "category": "教务通知",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://pe.haut.edu.cn/info/1015/9093.htm",
@@ -2553,7 +2553,7 @@
       "date": "2026-11-04",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cs.haut.edu.cn/info/1421/9834.htm",
@@ -2564,7 +2564,7 @@
       "date": "2026-11-03",
       "category": "科研学术",
       "summary": "来自复杂性科学研究院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lxy.haut.edu.cn/info/1016/18634.htm",
@@ -2707,7 +2707,7 @@
       "date": "2026-11-02",
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19391.htm",
@@ -2850,7 +2850,7 @@
       "date": "2026-11-02",
       "category": "学院动态",
       "summary": "来自土木工程学院（建筑学院）的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18585.htm",
@@ -2905,7 +2905,7 @@
       "date": "2026-10-30",
       "category": "网络服务",
       "summary": "来自信息化办公室的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://pe.haut.edu.cn/info/1024/9053.htm",
@@ -2916,7 +2916,7 @@
       "date": "2026-10-30",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1117/11414.htm",
@@ -2927,7 +2927,7 @@
       "date": "2026-10-30",
       "category": "校园通知",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62348.htm",
@@ -2938,7 +2938,7 @@
       "date": "2026-10-30",
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hqjt.haut.edu.cn/info/1072/12187.htm",
@@ -3081,7 +3081,7 @@
       "date": "2026-10-29",
       "category": "学生事务",
       "summary": "来自党委学生工作部的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://cs.haut.edu.cn/info/1421/9814.htm",
@@ -3092,7 +3092,7 @@
       "date": "2026-10-29",
       "category": "科研学术",
       "summary": "来自复杂性科学研究院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://law.haut.edu.cn/info/1002/19361.htm",
@@ -3202,7 +3202,7 @@
       "date": "2026-10-28",
       "category": "教务通知",
       "summary": "来自国际交流与合作处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1115/11394.htm",
@@ -3301,7 +3301,7 @@
       "date": "2026-10-28",
       "category": "校园通知",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62318.htm",
@@ -3312,7 +3312,7 @@
       "date": "2026-10-28",
       "category": "校园通知",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1034/62308.htm",
@@ -3345,7 +3345,7 @@
       "date": "2026-10-27",
       "category": "学院动态",
       "summary": "来自信息科学与工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://xgb.haut.edu.cn/info/1055/31538.htm",
@@ -3356,7 +3356,7 @@
       "date": "2026-10-27",
       "category": "学生事务",
       "summary": "来自党委学生工作部的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://swxy.haut.edu.cn/info/1073/26583.htm",
@@ -3378,7 +3378,7 @@
       "date": "2026-10-27",
       "category": "学院动态",
       "summary": "来自体育学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://design.haut.edu.cn/info/1030/19357.htm",
@@ -3411,7 +3411,7 @@
       "date": "2026-10-26",
       "category": "学院动态",
       "summary": "来自物理与新能源学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://mdsy.haut.edu.cn/info/1117/11374.htm",
@@ -3422,7 +3422,7 @@
       "date": "2026-10-26",
       "category": "校园通知",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18515.htm",
@@ -3466,7 +3466,7 @@
       "date": "2026-10-26",
       "category": "学生事务",
       "summary": "来自明德书院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://glxy.haut.edu.cn/info/1089/22998.htm",
@@ -3477,7 +3477,7 @@
       "date": "2026-10-26",
       "category": "学院动态",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/16631.htm",
@@ -3521,7 +3521,7 @@
       "date": "2026-10-23",
       "category": "教务通知",
       "summary": "来自化学化工学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://computer.haut.edu.cn/info/1009/34512.htm",
@@ -3532,7 +3532,7 @@
       "category": "学院动态",
       "summary": "据学院发布消息，该学科在2026中国最好学科排名中列全国第47名、河南省第一。",
       "source": "信息科学与工程学院",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://tj.haut.edu.cn/info/1092/23133.htm",
@@ -3543,7 +3543,7 @@
       "category": "竞赛活动",
       "summary": "报名截至11月10日，每队3人，鼓励跨年级组队；校赛材料统一发放，需依据通知完成报名。",
       "source": "土木工程学院（建筑学院）",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18465.htm",
@@ -3675,7 +3675,7 @@
       "date": "2026-10-23",
       "category": "科研学术",
       "summary": "来自复杂性科学研究院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sxytj.haut.edu.cn/info/1711/17081.htm",
@@ -3686,7 +3686,7 @@
       "date": "2026-10-23",
       "category": "学院动态",
       "summary": "来自数学与统计学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jwc.haut.edu.cn/info/1114/14271.htm",
@@ -3708,7 +3708,7 @@
       "date": "2026-10-22",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jwc.haut.edu.cn/info/1114/14281.htm",
@@ -3807,7 +3807,7 @@
       "date": "2026-10-21",
       "category": "教学教务",
       "summary": "来自研究生院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lib.haut.edu.cn/info/1162/18445.htm",
@@ -3939,7 +3939,7 @@
       "date": "2026-10-21",
       "category": "学院动态",
       "summary": "来自管理学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jdxy.haut.edu.cn/info/1080/41530.htm",
@@ -3950,7 +3950,7 @@
       "date": "2026-10-20",
       "category": "学院动态",
       "summary": "来自机电工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://aidata.haut.edu.cn/info/1009/13808.htm",
@@ -3972,7 +3972,7 @@
       "category": "学院动态",
       "summary": "周青教授报告安排于10月24日15:00—17:00，地点为人工智能与大数据学院6369会议室，涉及多主元合金与AI辅助材料设计。",
       "source": "人工智能与大数据学院",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1665/638281.htm",
@@ -3983,7 +3983,7 @@
       "date": "2026-10-16",
       "category": "科研学术",
       "summary": "来自学校官网的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://aidata.haut.edu.cn/info/1008/13768.htm",
@@ -4016,7 +4016,7 @@
       "date": "2026-10-12",
       "category": "科研学术",
       "summary": "来自学校官网的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lswz.haut.edu.cn/info/1068/10668.htm",
@@ -4027,7 +4027,7 @@
       "date": "2026-10-10",
       "category": "教务通知",
       "summary": "来自粮食和物资储备学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "market-survey-notice",
@@ -4048,7 +4048,7 @@
       "date": "2026-09-20",
       "category": "校园通知",
       "summary": "来自粮食和物资储备学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://xxb.haut.edu.cn/info/1032/22539.htm",
@@ -4059,7 +4059,7 @@
       "date": "2026-09-12",
       "category": "网络服务",
       "summary": "来自信息化办公室的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1065/630361.htm",
@@ -4070,7 +4070,7 @@
       "date": "2026-07-24",
       "category": "学校综合",
       "summary": "来自学校通知公告的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://jdxy.haut.edu.cn/info/1080/40680.htm",
@@ -4081,7 +4081,7 @@
       "date": "2026-07-11",
       "category": "学院动态",
       "summary": "来自机电工程学院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1065/609661.htm",
@@ -4092,7 +4092,7 @@
       "date": "2026-03-05",
       "category": "学校综合",
       "summary": "来自学校通知公告的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://zs.haut.edu.cn/info/3709/11752.htm",
@@ -4103,7 +4103,7 @@
       "date": "2026-01-23",
       "category": "教学教务",
       "summary": "来自招生工作办公室的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://zs.haut.edu.cn/info/3709/11772.htm",
@@ -4114,7 +4114,7 @@
       "date": "2026-01-21",
       "category": "教学教务",
       "summary": "来自招生工作办公室的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lab.haut.edu.cn/info/1023/8035.htm",
@@ -4125,7 +4125,7 @@
       "date": "2025-11-06",
       "category": "学习资源",
       "summary": "来自实验室管理处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://lab.haut.edu.cn/info/1023/8015.htm",
@@ -4136,7 +4136,7 @@
       "date": "2025-11-06",
       "category": "学习资源",
       "summary": "来自实验室管理处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://kjc.haut.edu.cn/info/1288/5788.htm",
@@ -4147,7 +4147,7 @@
       "date": "2022-01-10",
       "category": "科研学术",
       "summary": "来自科技处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1063/641521.htm",
@@ -4158,7 +4158,7 @@
       "date": null,
       "category": "学校综合",
       "summary": "来自学校官网的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1063/641401.htm",
@@ -4180,7 +4180,7 @@
       "date": null,
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://youth.haut.edu.cn/info/1035/61808.htm",
@@ -4191,7 +4191,7 @@
       "date": null,
       "category": "学生事务",
       "summary": "来自校团委的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://job.haut.edu.cn/module/campustalkdetail/id-6adffc14de54065d55b05cb7/nid-8781",
@@ -4246,7 +4246,7 @@
       "date": null,
       "category": "交流发展",
       "summary": "来自国际交流与合作处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://www.haut.edu.cn/info/1063/634971.htm",
@@ -4268,7 +4268,7 @@
       "date": null,
       "category": "科研学术",
       "summary": "来自科技处的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://shekechu.haut.edu.cn/info/1059/7452.htm",
@@ -4301,7 +4301,7 @@
       "date": null,
       "category": "校园生活",
       "summary": "来自校医院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://hospital.haut.edu.cn/info/1063/9422.htm",
@@ -4312,7 +4312,7 @@
       "date": null,
       "category": "校园生活",
       "summary": "来自校医院的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://sfl.haut.edu.cn/info/1063/20397.htm",
@@ -4389,7 +4389,7 @@
       "date": null,
       "category": "学校综合",
       "summary": "来自信息公开的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "campus-https://xzbgs.haut.edu.cn/info/1005/11155.htm",
@@ -4400,7 +4400,7 @@
       "date": null,
       "category": "学校综合",
       "summary": "来自信息公开的公开信息，具体要求请查看官方原文。",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     }
   ],
   "projects": [
@@ -4410,7 +4410,7 @@
       "name": "Excalidraw 白板",
       "url": "https://github.com/excalidraw/excalidraw",
       "description": "手绘风格的在线白板和图解工具。",
-      "stars": 136407,
+      "stars": 136456,
       "language": "TypeScript",
       "license": "MIT",
       "category": "效率工具",
@@ -4421,11 +4421,11 @@
         "白板",
         "项目表达"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:52 GMT",
       "status": "ok",
       "error": null,
-      "pushedAt": "2026-11-27T21:58:20Z"
+      "pushedAt": "2026-11-28T21:41:28Z"
     },
     {
       "id": "firstcontributions--first-contributions",
@@ -4433,7 +4433,7 @@
       "name": "第一次开源贡献",
       "url": "https://github.com/firstcontributions/first-contributions",
       "description": "通过实际仓库操作练习第一次 Pull Request。",
-      "stars": 57015,
+      "stars": 57026,
       "language": null,
       "license": "MIT",
       "category": "开源实践",
@@ -4444,34 +4444,11 @@
         "PR",
         "新手友好"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:52 GMT",
       "status": "ok",
       "error": null,
-      "pushedAt": "2026-11-27T20:22:23Z"
-    },
-    {
-      "id": "CyC2018--CS-Notes",
-      "repo": "CyC2018/CS-Notes",
-      "name": "CS-Notes",
-      "url": "https://github.com/CyC2018/CS-Notes",
-      "description": "算法、操作系统、网络和数据库等学习笔记。",
-      "stars": 186603,
-      "language": "JavaScript",
-      "license": "未标明",
-      "category": "CS基础",
-      "fit": "适合作为查阅资料；面试章节不必提前刷完。",
-      "firstStep": "从数据结构目录选择当前课堂主题做复习。",
-      "tags": [
-        "中文",
-        "基础笔记",
-        "查阅"
-      ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
-      "apiDate": "Fri, 23 Oct 2026 15:20:54 GMT",
-      "status": "ok",
-      "error": null,
-      "pushedAt": "2026-11-27T19:44:25Z"
+      "pushedAt": "2026-11-28T20:42:19Z"
     },
     {
       "id": "microsoft--PowerToys",
@@ -4479,7 +4456,7 @@
       "name": "Windows PowerToys",
       "url": "https://github.com/microsoft/PowerToys",
       "description": "Windows 桌面效率工具集。",
-      "stars": 141482,
+      "stars": 141505,
       "language": "C",
       "license": "MIT",
       "category": "效率工具",
@@ -4490,11 +4467,34 @@
         "效率",
         "桌面"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:53 GMT",
       "status": "ok",
       "error": null,
-      "pushedAt": "2026-11-27T19:41:59Z"
+      "pushedAt": "2026-11-28T12:42:05Z"
+    },
+    {
+      "id": "CyC2018--CS-Notes",
+      "repo": "CyC2018/CS-Notes",
+      "name": "CS-Notes",
+      "url": "https://github.com/CyC2018/CS-Notes",
+      "description": "算法、操作系统、网络和数据库等学习笔记。",
+      "stars": 186602,
+      "language": "JavaScript",
+      "license": "未标明",
+      "category": "CS基础",
+      "fit": "适合作为查阅资料；面试章节不必提前刷完。",
+      "firstStep": "从数据结构目录选择当前课堂主题做复习。",
+      "tags": [
+        "中文",
+        "基础笔记",
+        "查阅"
+      ],
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
+      "apiDate": "Fri, 23 Oct 2026 15:20:54 GMT",
+      "status": "ok",
+      "error": null,
+      "pushedAt": "2026-11-27T19:44:25Z"
     },
     {
       "id": "krahets--hello-algo",
@@ -4502,7 +4502,7 @@
       "name": "Hello 算法",
       "url": "https://github.com/krahets/hello-algo",
       "description": "图解数据结构与算法，提供多语言示例。",
-      "stars": 132785,
+      "stars": 132804,
       "language": "Python",
       "license": "NOASSERTION",
       "category": "算法",
@@ -4513,7 +4513,7 @@
         "C 示例",
         "可视化"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:49 GMT",
       "status": "ok",
       "error": null,
@@ -4526,7 +4526,7 @@
       "name": "免费编程书籍",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": "按语言整理的免费编程书籍和课程索引。",
-      "stars": 402381,
+      "stars": 402402,
       "language": "Python",
       "license": "CC-BY-4.0",
       "category": "CS基础",
@@ -4537,7 +4537,7 @@
         "电子书",
         "免费"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:49 GMT",
       "status": "ok",
       "error": null,
@@ -4549,7 +4549,7 @@
       "name": "生成式 AI 入门",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "description": "生成式 AI 概念、提示词及应用开发课程。",
-      "stars": 124440,
+      "stars": 124487,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "category": "AI入门",
@@ -4560,7 +4560,7 @@
         "课程",
         "API"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:52 GMT",
       "status": "ok",
       "error": null,
@@ -4572,7 +4572,7 @@
       "name": "项目式学习资源库",
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "按语言整理的完整项目教程合集，C/C++ 区包含 Shell、文本编辑器、哈希表、数据库和虚拟机等实践。",
-      "stars": 290611,
+      "stars": 290637,
       "language": "Python",
       "license": "MIT",
       "category": "软件工程",
@@ -4584,7 +4584,7 @@
         "C语言",
         "初学者进阶"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": null,
       "status": "ok",
       "error": null,
@@ -4597,7 +4597,7 @@
       "name": "动手重造 X",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "分主题整理编译器、数据库、解释器等构建教程。",
-      "stars": 565978,
+      "stars": 566188,
       "language": "Markdown",
       "license": "未标明",
       "category": "项目实践",
@@ -4608,7 +4608,7 @@
         "英文",
         "进阶储备"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:52 GMT",
       "status": "ok",
       "error": null,
@@ -4620,7 +4620,7 @@
       "name": "AI 入门课程",
       "url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "微软维护的人工智能基础课程与实验。",
-      "stars": 71313,
+      "stars": 71334,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "category": "AI入门",
@@ -4631,7 +4631,7 @@
         "AI基础",
         "课程"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:50 GMT",
       "status": "ok",
       "error": null,
@@ -4643,7 +4643,7 @@
       "name": "C 项目式练习",
       "url": "https://github.com/labex-labs/c-practice-projects",
       "description": "19 个面向初学者的 C 小项目，提供中文说明与分级练习路径。",
-      "stars": 1716,
+      "stars": 1715,
       "language": "C",
       "license": "未核实",
       "category": "C 语言",
@@ -4655,7 +4655,7 @@
         "项目练习",
         "中文"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": null,
       "status": "ok",
       "error": null,
@@ -4668,7 +4668,7 @@
       "name": "OSSU 计算机科学",
       "url": "https://github.com/ossu/computer-science",
       "description": "社区维护的系统计算机科学课程路线。",
-      "stars": 211622,
+      "stars": 211643,
       "language": "HTML",
       "license": "MIT",
       "category": "CS基础",
@@ -4679,7 +4679,7 @@
         "系统课程",
         "自学"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:49 GMT",
       "pushedAt": "2026-11-09T06:27:27Z",
       "status": "ok",
@@ -4691,7 +4691,7 @@
       "name": "机器学习入门",
       "url": "https://github.com/microsoft/ML-For-Beginners",
       "description": "围绕传统机器学习的入门课程和动手实验。",
-      "stars": 92518,
+      "stars": 92515,
       "language": "Jupyter Notebook",
       "license": "MIT",
       "category": "AI入门",
@@ -4702,7 +4702,7 @@
         "机器学习",
         "实验"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:51 GMT",
       "status": "ok",
       "error": null,
@@ -4714,7 +4714,7 @@
       "name": "计算机教育缺失的一课",
       "url": "https://github.com/missing-semester/missing-semester",
       "description": "Shell、Git、编辑器与调试等实用工具课程。",
-      "stars": 6234,
+      "stars": 6238,
       "language": "CSS",
       "license": "NOASSERTION",
       "category": "效率工具",
@@ -4725,7 +4725,7 @@
         "Shell",
         "工具课"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:49 GMT",
       "status": "ok",
       "error": null,
@@ -4737,7 +4737,7 @@
       "name": "CS 自学指南",
       "url": "https://github.com/PKUFlyingPig/cs-self-learning",
       "description": "中文计算机课程和自学路线导航。",
-      "stars": 76902,
+      "stars": 76909,
       "language": "HTML",
       "license": "MIT",
       "category": "CS基础",
@@ -4748,7 +4748,7 @@
         "路线",
         "课程"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:26:55 GMT",
       "pushedAt": "2026-09-17T02:11:53Z",
       "status": "ok",
@@ -4772,7 +4772,7 @@
         "项目学习",
         "初学者进阶"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": null,
       "status": "ok",
       "pushedAt": "2026-06-18T14:18:13Z",
@@ -4796,7 +4796,7 @@
         "数据结构",
         "源码"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:50 GMT",
       "status": "ok",
       "error": null,
@@ -4810,7 +4810,7 @@
       "name": "命令行的艺术",
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "description": "命令行基础、技巧与常用工具的知识清单。",
-      "stars": 162849,
+      "stars": 162847,
       "language": null,
       "license": "未标明",
       "category": "效率工具",
@@ -4821,7 +4821,7 @@
         "中文翻译",
         "速查"
       ],
-      "verifiedAt": "2026-11-27T22:02:21.610Z",
+      "verifiedAt": "2026-11-28T22:05:20.241Z",
       "apiDate": "Fri, 23 Oct 2026 15:20:54 GMT",
       "status": "ok",
       "error": null,
@@ -5444,6 +5444,182 @@
       "collectedAt": "2026-11-27T22:02:21.610Z"
     },
     {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "title": "b12842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+      "title": "b12840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "title": "b12839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+      "title": "b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+      "title": "b12835",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+      "title": "b12833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+      "title": "b12832",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+      "title": "b12831",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+      "date": "2026-11-28",
+      "sourceId": "ggml-org--llama.cpp",
+      "source": "ggml-org/llama.cpp 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795900833",
+      "title": "viable/strict/1795900833",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795900833",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795895416",
+      "title": "viable/strict/1795895416",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795895416",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795888211",
+      "title": "viable/strict/1795888211",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795888211",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795877423",
+      "title": "viable/strict/1795877423",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795877423",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795875659",
+      "title": "viable/strict/1795875659: [xpu] Fix from_blob on pinned host memory (#206921)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795875659",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795872014",
+      "title": "viable/strict/1795872014",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795872014",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795854141",
+      "title": "viable/strict/1795854141: [torchtitan hash update] update the pinned torchtitan hash (#206934)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795854141",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
+      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795852239",
+      "title": "viable/strict/1795852239: [docs] Clarify recommended wrap_triton usage (#152870) (#204238)",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795852239",
+      "date": "2026-11-28",
+      "sourceId": "pytorch--pytorch",
+      "source": "pytorch/pytorch 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
+    },
+    {
       "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12819",
       "title": "b12819: CUDA: cache the device type at init (#33142)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12819",
@@ -5540,7 +5716,7 @@
       "source": "ollama/ollama 官方发布",
       "category": "开源动态",
       "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795812629",
@@ -5607,6 +5783,17 @@
       "category": "开源动态",
       "summary": "GitHub 官方版本发布记录",
       "collectedAt": "2026-11-27T22:02:21.610Z"
+    },
+    {
+      "id": "tech-https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "title": "v0.40.20-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "date": "2026-11-27",
+      "sourceId": "ollama--ollama",
+      "source": "ollama/ollama 官方发布",
+      "category": "开源动态",
+      "summary": "GitHub 官方版本发布记录",
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
@@ -5705,7 +5892,7 @@
       "source": "ollama/ollama 官方发布",
       "category": "开源动态",
       "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
+      "collectedAt": "2026-11-28T22:05:20.241Z"
     },
     {
       "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795718990",
@@ -6113,193 +6300,6 @@
       "category": "开源动态",
       "summary": "GitHub 官方版本发布记录",
       "collectedAt": "2026-11-25T01:47:09.631Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12692",
-      "title": "b12692: webgpu : Fix indexing bug in softmax kernel (#32691)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12692",
-      "date": "2026-11-24",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-25T01:47:09.631Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12690",
-      "title": "b12690",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12690",
-      "date": "2026-11-24",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-25T01:47:09.631Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12686",
-      "title": "b12686",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12686",
-      "date": "2026-11-24",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-25T01:47:09.631Z"
-    },
-    {
-      "id": "tech-https://github.com/huggingface/transformers/releases/tag/v5.24.1",
-      "title": "Patch release v5.24.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
-      "date": "2026-11-24",
-      "sourceId": "huggingface--transformers",
-      "source": "huggingface/transformers 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
-    },
-    {
-      "id": "tech-https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
-      "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
-      "date": "2026-11-24",
-      "sourceId": "vllm-project--vllm",
-      "source": "vllm-project/vllm 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
-    },
-    {
-      "id": "tech-https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "title": "v0.40.18",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "date": "2026-11-24",
-      "sourceId": "ollama--ollama",
-      "source": "ollama/ollama 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
-    },
-    {
-      "id": "tech-https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0",
-      "title": "v0.40.18-rc0: inkling2: faster Metal decode, prefill and draft rounds (#19843)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0",
-      "date": "2026-11-24",
-      "sourceId": "ollama--ollama",
-      "source": "ollama/ollama 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-27T22:02:21.610Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12655",
-      "title": "b12655: cmake: treat kleidiai files as vendored (#32605)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12655",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12653",
-      "title": "b12653: ggml : update cmake MATH_LIBRARY check (#32864)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12653",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12651",
-      "title": "b12651",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12651",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12650",
-      "title": "b12650",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12650",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12649",
-      "title": "b12649",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12649",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12648",
-      "title": "b12648",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12648",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12647",
-      "title": "b12647",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12647",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/ggml-org/llama.cpp/releases/tag/b12646",
-      "title": "b12646",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12646",
-      "date": "2026-11-23",
-      "sourceId": "ggml-org--llama.cpp",
-      "source": "ggml-org/llama.cpp 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795436868",
-      "title": "viable/strict/1795436868",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795436868",
-      "date": "2026-11-23",
-      "sourceId": "pytorch--pytorch",
-      "source": "pytorch/pytorch 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
-    },
-    {
-      "id": "tech-https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795431011",
-      "title": "viable/strict/1795431011",
-      "url": "https://github.com/pytorch/pytorch/releases/tag/viable%2Fstrict%2F1795431011",
-      "date": "2026-11-23",
-      "sourceId": "pytorch--pytorch",
-      "source": "pytorch/pytorch 官方发布",
-      "category": "开源动态",
-      "summary": "GitHub 官方版本发布记录",
-      "collectedAt": "2026-11-23T21:58:33.056Z"
     }
   ],
   "sources": [
@@ -6314,8 +6314,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6329,8 +6329,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6344,8 +6344,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6359,8 +6359,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6374,8 +6374,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6389,8 +6389,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6404,8 +6404,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6419,8 +6419,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6434,8 +6434,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6449,8 +6449,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6464,8 +6464,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6479,8 +6479,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6494,8 +6494,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6509,8 +6509,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6524,8 +6524,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6539,7 +6539,7 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "error",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
       "lastSuccessAt": null,
       "error": "该页面需要学校统一认证或校园网/VPN"
     },
@@ -6554,8 +6554,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6569,8 +6569,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6584,8 +6584,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6599,8 +6599,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6614,8 +6614,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6629,8 +6629,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6644,8 +6644,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6659,8 +6659,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6674,8 +6674,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6689,8 +6689,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6704,8 +6704,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6719,8 +6719,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6734,8 +6734,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6749,8 +6749,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6764,8 +6764,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6779,8 +6779,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6794,8 +6794,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6809,8 +6809,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6824,8 +6824,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6839,8 +6839,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6854,8 +6854,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6869,8 +6869,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6884,8 +6884,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6899,7 +6899,7 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "error",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
       "lastSuccessAt": null,
       "error": "未识别到列表，保留上次记录；请查看原站"
     },
@@ -6914,8 +6914,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6929,8 +6929,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6944,8 +6944,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6959,8 +6959,8 @@
       "checkedAt": "2026-10-23",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6972,8 +6972,8 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6985,8 +6985,8 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -6998,8 +6998,8 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7011,8 +7011,8 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7024,8 +7024,8 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7037,7 +7037,7 @@
       "category": "开源动态",
       "description": "GitHub 官方版本发布记录",
       "status": "error",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
       "lastSuccessAt": "2026-11-15T22:03:04.305Z",
       "error": "HTTP 404"
     },
@@ -7049,8 +7049,8 @@
       "description": "官网通知公告列表，发布日期以原文为准",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7061,8 +7061,8 @@
       "description": "官网通知公告列表，发布日期以原文为准",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7073,8 +7073,8 @@
       "description": "官网通知公告列表，发布日期以原文为准",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7085,8 +7085,8 @@
       "description": "官网通知公告列表，发布日期以原文为准",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     },
     {
@@ -7097,8 +7097,8 @@
       "description": "官网通知公告列表，发布日期以原文为准",
       "kind": "campus",
       "status": "ok",
-      "lastChecked": "2026-11-27T22:02:21.610Z",
-      "lastSuccessAt": "2026-11-27T22:02:21.610Z",
+      "lastChecked": "2026-11-28T22:05:20.241Z",
+      "lastSuccessAt": "2026-11-28T22:05:20.241Z",
       "error": null
     }
   ],
@@ -7159,11 +7159,11 @@
     "timezone": "Asia/Shanghai",
     "timing": "best-effort"
   },
-  "curatedAt": "2026-11-27T22:04:01.429Z",
+  "curatedAt": "2026-11-28T22:06:24.259Z",
   "storageReady": true,
   "delivery": {
     "mode": "mirror",
-    "checkedAt": "2026-11-27T22:04:17.785Z",
+    "checkedAt": "2026-11-28T22:06:36.624Z",
     "upstreamMode": "live",
     "attempts": 1
   }
