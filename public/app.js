@@ -135,7 +135,7 @@ function campusPanel(full=false){
     <div class="panel-head"><h2 class="panel-title">${icon('graduation-cap')}校园资讯</h2>${full?`<span class="live-label">${num(items.length)} 条信息</span>`:sectionLink('campus')}</div>
     <div class="tabs ${showAll?'expanded':''}" aria-label="校园资讯分类">
       ${visible.map(c=>`<button class="tab ${state.filter===c?'active':''}" aria-pressed="${state.filter===c}" data-action="filter" data-filter="${esc(c)}">${esc(c)}</button>`).join('')}
-      ${cats.length>5?`<button class="tab expand" aria-expanded="${!!state.expandCategories}" data-action="categories">${showAll?'收起':'更多'}${icon('chevron-down','small')}</button>`:''}
+      ${cats.length>5?`<button class="tab expand" aria-expanded="${!!state.expandCategories}" data-action="categories">${showAll?'收起':'更多'}<svg class="icon small" aria-hidden="true" viewBox="0 0 24 24"> <path d="m6 9 6 6 6-6" /> </svg></button>`:''}
     </div>
     <div class="news-list">${items.slice(0,full?state.limit:5).map(i=>campusItem(i,full)).join('')||empty('这个分类还没有资讯','可以查看全部资讯，或稍后更新。')}</div>
     ${full&&items.length>state.limit?`<div class="panel-foot"><button data-action="more">再看 ${Math.min(60,items.length-state.limit)} 条</button></div>`:''}

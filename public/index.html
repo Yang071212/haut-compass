@@ -15,7 +15,7 @@
   <script>try { if(localStorage.getItem('compass-theme')==='dark')document.documentElement.dataset.theme='dark' }catch{}</script>
   <link rel="stylesheet" href="./style.css?v=7">
   <script src="./vendor/fuse.js" defer></script>
-  <script src="./app.js?v=7" defer></script>
+  <script src="./app.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳转到内容</a>
@@ -48,7 +48,7 @@
         <svg class="icon"><use href="./icons.svg#monitor-smartphone"></use></svg>
         <span><strong>添加到桌面</strong><small>电脑和手机都能用</small></span>
       </button>
-      <div class="sidebar-foot"><svg class="icon"><use href="./icons.svg#cloud"></use></svg><span id="sync-stamp">正在同步</span></div>
+      <div class="sidebar-foot"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"> <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /> </svg><span id="sync-stamp">正在同步</span></div>
     </div>
   </aside>
 
@@ -56,7 +56,7 @@
     <header class="topbar">
       <div class="topbar-left">
         <button class="icon-button menu-button" data-action="menu" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false"><svg class="icon"><use href="./icons.svg#menu"></use></svg></button>
-        <button class="icon-button collapse-button" data-action="collapse" aria-label="折叠侧栏" aria-controls="sidebar" aria-expanded="true" title="切换侧栏"><svg class="icon"><use href="./icons.svg#panel-left"></use></svg></button>
+        <button class="icon-button collapse-button" data-action="collapse" aria-label="折叠侧栏" aria-controls="sidebar" aria-expanded="true" title="切换侧栏"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"> <rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> </svg></button>
         <span class="bar-divider"></span>
         <h1 id="breadcrumb-current">今日概览</h1>
         <a class="mobile-brand" href="#overview">工大 <b>Compass</b></a>
@@ -70,7 +70,7 @@
         </div>
         <button class="icon-button search-toggle" data-action="search" aria-label="打开搜索"><svg class="icon"><use href="./icons.svg#search"></use></svg></button>
         <button class="icon-button refresh-button" id="refresh-button" data-action="refresh" aria-label="重新读取已发布镜像，不触发后台采集" title="重新读取已发布镜像，不触发后台采集"><svg class="icon"><use href="./icons.svg#refresh-cw"></use></svg><span class="sr-only">读取镜像</span></button>
-        <button class="icon-button" id="theme-button" data-action="theme" aria-label="切换到深色模式" title="切换到深色模式"><svg class="icon moon"><use href="./icons.svg#moon"></use></svg><svg class="icon sun"><use href="./icons.svg#sun"></use></svg></button>
+        <button class="icon-button" id="theme-button" data-action="theme" aria-label="切换到深色模式" title="切换到深色模式"><svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"> <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /> </svg><svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /> </svg></button>
         <span class="bar-divider"></span>
         <button class="top-avatar" data-action="navigate" data-view="saved" title="我的收藏" aria-label="我的收藏"></button>
       </div>
