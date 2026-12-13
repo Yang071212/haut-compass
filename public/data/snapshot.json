@@ -4845,8 +4845,8 @@
       "campusDeadline": "2026-12-16T23:59:00+08:00",
       "firstStep": "先登录学校WPS账号，从WPS客户端首页工作台或官方活动链接进入知识库，完成一次模拟答题。",
       "additionalUrl": "https://365.kdocs.cn/woa/im/app",
-      "checkedAt": "2026-12-04",
-      "verifiedAt": "2026-12-04T04:49:00Z"
+      "checkedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14"
     },
     {
       "id": "lanqiao-software-next",
@@ -4860,8 +4860,8 @@
       "fit": "优先推荐：大一C语言入门至基础算法阶段，可先选C/C++方向。",
       "eligibility": "具有正式学籍的全日制本科生等；官网规定其他院校本科生可选大学B组及以上，最终按院校审核和报名时资格确定。",
       "additionalUrl": "https://x-static.lanqiao.cn/upload/202511/courseimg/2a04ace9-a1b4-4260-8973-2ab331db7c0e.pdf",
-      "checkedAt": "2026-11-28",
-      "verifiedAt": "2026-11-27T22:03:00Z",
+      "checkedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "campusDeadline": null,
       "firstStep": "先向学院辅导员或程序设计课程老师确认校内负责人及截止，再在官网实名认证并选择学校；本周先练循环枚举、数组和字符串题。"
     },
@@ -7007,11 +7007,11 @@
     "timezone": "Asia/Shanghai",
     "timing": "best-effort"
   },
-  "curatedAt": "2026-12-13T21:58:23.654Z",
+  "curatedAt": "2026-12-13T22:00:20.654Z",
   "storageReady": true,
   "delivery": {
     "mode": "mirror",
-    "checkedAt": "2026-12-13T21:58:23.654Z",
+    "checkedAt": "2026-12-13T22:00:20.654Z",
     "upstreamMode": "live",
     "attempts": 1
   }
